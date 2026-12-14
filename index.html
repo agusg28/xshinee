@@ -5,147 +5,141 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>XSHINEE — Animasi Cerita Pendek</title>
 <meta name="description" content="Animasi cerita pendek tiap hari. Bayangin kalau... yang bikin mikir. Ide komentarmu bisa jadi animasi berikutnya.">
-<meta name="theme-color" content="#fdfbff">
+<meta name="theme-color" content="#070722">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
 <style>
-/* Hallmark · genre: modern-minimal · theme: custom warna-logo-sosmed · kartu melayang bersih, aksen YouTube/TikTok/Instagram */
+/* Hallmark · tema: logo XS navy-cyan neon · frontend-design anti-template · kontras teks ≥4.5:1 (leonardo) */
 :root{
-  --ink:#17131f;
-  --muted:#57506a;
-  --kertas:#ffffff;
-  --yt:#ff0000;
-  --yt-lembut:#fff1f1;
-  --tt-hitam:#010101;
-  --tt-cyan:#25f4ee;
-  --tt-pink:#fe2c55;
-  --tt-lembut:#f4f4f6;
-  --ig-1:#833ab4;
-  --ig-2:#fd1d1d;
-  --ig-3:#f77737;
-  --ig-4:#fcaf45;
-  --ig-lembut:#fff4ec;
-  --senja:#f7a54a;
+  --navy:#070722;
+  --navy2:#0e0f2e;
+  --panel:rgba(19,24,64,.72);
+  --panel2:rgba(24,32,84,.62);
+  --cyan:#00e5ff;
+  --cyan2:#22d3ee;
+  --cyan-lembut:#a5f3fc;
+  --putih:#ffffff;
+  --teks:#eefcff;
+  --muted:#b9d7ea;
+  --garis:rgba(0,229,255,.34);
   --font:ui-rounded,"SF Pro Rounded","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{overflow-x:clip}
 body{
-  font-family:var(--font);color:var(--ink);min-height:100vh;
+  font-family:var(--font);color:var(--teks);min-height:100vh;
   background:
-    radial-gradient(420px 300px at 8% -4%,rgba(255,0,0,.13),transparent 65%),
-    radial-gradient(420px 320px at 96% 12%,rgba(37,244,238,.20),transparent 65%),
-    radial-gradient(460px 340px at 50% 108%,rgba(253,29,29,.12),transparent 65%),
-    radial-gradient(380px 280px at 92% 78%,rgba(131,58,180,.13),transparent 65%),
-    linear-gradient(180deg,#fdfbff,#f7f5fc);
+    radial-gradient(480px 340px at 50% -6%,rgba(0,229,255,.30),transparent 66%),
+    radial-gradient(420px 320px at 96% 30%,rgba(34,211,238,.16),transparent 65%),
+    radial-gradient(460px 360px at 4% 82%,rgba(0,140,255,.18),transparent 66%),
+    linear-gradient(180deg,var(--navy2),var(--navy) 46%,#05051a);
 }
-main{max-width:460px;margin:0 auto;padding:34px 20px 42px}
+main{max-width:460px;margin:0 auto;padding:34px 20px 42px;position:relative}
+.bintang{position:absolute;color:var(--cyan-lembut);text-shadow:0 0 12px var(--cyan);animation:kelip 2.8s ease-in-out infinite;pointer-events:none}
+.b1{top:26px;left:26px;font-size:15px}.b2{top:88px;right:30px;font-size:19px;animation-delay:.9s}.b3{top:210px;left:14px;font-size:12px;animation-delay:1.6s}
+@keyframes kelip{0%,100%{opacity:.35;transform:scale(.85)}50%{opacity:1;transform:scale(1.15)}}
 
-/* --- kepala --- */
+/* --- kepala + logo XS --- */
 .kepala{text-align:center}
 .logo{
-  width:84px;height:84px;margin:0 auto 16px;border-radius:26px;
-  background:conic-gradient(from 210deg,var(--ig-1),var(--ig-2),var(--ig-3),var(--ig-4),var(--tt-cyan),var(--ig-1));
-  display:flex;align-items:center;justify-content:center;
-  box-shadow:0 14px 30px rgba(23,19,31,.18);
-  animation:napas 5s ease-in-out infinite;
+  width:128px;height:128px;margin:0 auto 16px;border-radius:50%;object-fit:cover;display:block;
+  border:2px solid rgba(0,229,255,.55);
+  box-shadow:0 0 0 6px rgba(0,229,255,.10),0 0 34px rgba(0,229,255,.55),0 18px 38px rgba(0,0,0,.5);
+  animation:glow 3.6s ease-in-out infinite;
 }
-.logo span{
-  width:64px;height:64px;border-radius:20px;background:var(--kertas);
-  display:flex;align-items:center;justify-content:center;
-  font-size:30px;font-weight:900;letter-spacing:1px;
-  background-image:linear-gradient(120deg,var(--yt),var(--tt-pink) 45%,var(--ig-1));
-  -webkit-background-clip:text;background-clip:text;color:transparent;
-}
-@keyframes napas{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 6px rgba(0,229,255,.10),0 0 26px rgba(0,229,255,.45),0 18px 38px rgba(0,0,0,.5)}50%{box-shadow:0 0 0 8px rgba(0,229,255,.14),0 0 46px rgba(0,229,255,.75),0 18px 38px rgba(0,0,0,.5)}}
 .stiker{
-  display:inline-block;background:var(--senja);color:var(--ink);font-weight:800;
+  display:inline-block;color:var(--navy);font-weight:900;
+  background:linear-gradient(95deg,var(--cyan-lembut),var(--cyan) 55%,var(--cyan2));
   padding:6px 15px;border-radius:999px;transform:rotate(-2.5deg);
-  box-shadow:0 6px 14px rgba(247,165,74,.45);font-size:14.5px;
+  box-shadow:0 0 20px rgba(0,229,255,.55);font-size:14.5px;
 }
 h1{
   font-size:clamp(50px,14.5vw,68px);font-weight:900;letter-spacing:2.5px;line-height:1.04;
   margin:14px 0 8px;overflow-wrap:break-word;min-width:0;
-  background:linear-gradient(95deg,var(--yt) 0%,var(--tt-pink) 34%,var(--ig-1) 68%,var(--ig-3) 100%);
+  background:linear-gradient(100deg,var(--cyan) 0%,var(--putih) 48%,var(--cyan2) 100%);
   -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 16px rgba(0,229,255,.45));
 }
 .tagline{font-size:16.5px;line-height:1.55;font-weight:600;color:var(--muted);max-width:36ch;margin:0 auto}
-.tagline strong{color:var(--ink)}
+.tagline strong{color:var(--putih)}
 
-/* --- tombol sosmed: kartu melayang warna logo --- */
+/* --- tombol sosmed: panel navy, ikon cyan, aksen platform tipis --- */
 .sosmed{margin-top:28px;display:grid;gap:14px}
 a.tombol{
-  display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink);
-  background:var(--kertas);border-radius:22px;padding:15px 18px;min-height:72px;
-  box-shadow:0 10px 26px rgba(23,19,31,.09),0 2px 6px rgba(23,19,31,.05);
-  border:1.5px solid rgba(23,19,31,.05);
-  transition:transform .18s ease,box-shadow .18s ease;
+  display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--teks);
+  background:linear-gradient(135deg,var(--panel2),var(--panel));
+  border-radius:22px;padding:15px 18px;min-height:72px;
+  border:1.5px solid var(--garis);
+  box-shadow:0 12px 28px rgba(0,0,0,.42),inset 0 1px 0 rgba(165,243,252,.14);
+  transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+  backdrop-filter:blur(8px);
 }
-a.tombol:hover{transform:translateY(-3px)}
+a.tombol:hover{transform:translateY(-3px);border-color:rgba(0,229,255,.75);box-shadow:0 16px 34px rgba(0,0,0,.45),0 0 24px rgba(0,229,255,.35)}
 a.tombol:active{transform:translateY(0) scale(.99)}
-a.tombol.yt:hover{box-shadow:0 16px 32px rgba(255,0,0,.20)}
-a.tombol.tt:hover{box-shadow:-5px 10px 26px rgba(37,244,238,.35),5px 12px 26px rgba(254,44,85,.28)}
-a.tombol.ig:hover{box-shadow:0 16px 32px rgba(253,29,29,.22)}
-a.tombol:focus-visible{outline:3px solid var(--ig-1);outline-offset:3px}
+a.tombol:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
 .ikon{
-  flex:0 0 48px;width:48px;height:48px;border-radius:15px;color:#fff;
-  display:flex;align-items:center;justify-content:center;
+  flex:0 0 48px;width:48px;height:48px;border-radius:15px;color:var(--navy);
+  display:flex;align-items:center;justify-content:center;position:relative;
+  background:linear-gradient(140deg,var(--putih),var(--cyan-lembut) 38%,var(--cyan) 100%);
+  box-shadow:0 0 18px rgba(0,229,255,.55);
 }
-.ikon.yt{background:var(--yt);box-shadow:0 8px 16px rgba(255,0,0,.35)}
-.ikon.tt{background:var(--tt-hitam);box-shadow:-3px 3px 0 var(--tt-cyan),3px -3px 0 var(--tt-pink)}
-.ikon.ig{background:linear-gradient(45deg,var(--ig-4),var(--ig-3) 32%,var(--ig-2) 58%,var(--ig-1) 100%);box-shadow:0 8px 16px rgba(253,29,29,.30)}
+.ikon::after{content:"";position:absolute;right:6px;bottom:6px;width:8px;height:8px;border-radius:50%}
+.ikon.yt::after{background:#ff0000;box-shadow:0 0 8px #ff0000}
+.ikon.tt::after{background:#fe2c55;box-shadow:-4px 0 0 #25f4ee,0 0 8px #fe2c55}
+.ikon.ig::after{background:linear-gradient(45deg,#fcaf45,#fd1d1d,#833ab4);box-shadow:0 0 8px #fd1d1d}
 .ikon svg{width:25px;height:25px;fill:currentColor}
-.tombol .nama{font-size:18.5px;font-weight:900;line-height:1.15}
+.tombol .nama{font-size:18.5px;font-weight:900;line-height:1.15;color:var(--putih)}
 .tombol .ket{display:block;font-size:14px;font-weight:600;color:var(--muted);margin-top:2px}
-.tombol .panah{margin-left:auto;font-size:21px;font-weight:900;color:var(--muted)}
-a.tombol.yt .panah{color:var(--yt)}
-a.tombol.tt .panah{color:var(--tt-pink)}
-a.tombol.ig .panah{color:var(--ig-2)}
+.tombol .panah{margin-left:auto;font-size:21px;font-weight:900;color:var(--cyan);text-shadow:0 0 10px rgba(0,229,255,.8)}
 
 /* --- episode unggulan --- */
-h2{margin:36px 0 4px;font-size:23px;font-weight:900;letter-spacing:.2px}
+h2{margin:36px 0 4px;font-size:23px;font-weight:900;letter-spacing:.2px;color:var(--putih)}
+h2 .aksen{color:var(--cyan)}
 .sub{color:var(--muted);font-weight:600;font-size:15px;margin-bottom:16px}
 .episode{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .kartu{
-  min-width:0;background:var(--kertas);border-radius:20px;overflow:hidden;
-  border:1.5px solid rgba(23,19,31,.05);
-  box-shadow:0 10px 24px rgba(23,19,31,.08);
-  transition:transform .18s ease;
+  min-width:0;background:linear-gradient(150deg,var(--panel2),var(--panel));border-radius:20px;overflow:hidden;
+  border:1.5px solid var(--garis);
+  box-shadow:0 12px 26px rgba(0,0,0,.4);
+  transition:transform .18s ease,box-shadow .18s ease;
 }
-.kartu:hover{transform:translateY(-3px)}
-.kartu .layar{height:58px;position:relative}
-.layar.raja{background:linear-gradient(120deg,var(--yt),var(--ig-3))}
-.layar.angkringan{background:linear-gradient(120deg,var(--ig-4),var(--ig-3))}
-.layar.ocid{background:linear-gradient(120deg,var(--tt-hitam),#2b2b33)}
-.layar.bobob{background:linear-gradient(120deg,var(--ig-1),var(--tt-pink))}
+.kartu:hover{transform:translateY(-3px);box-shadow:0 16px 30px rgba(0,0,0,.45),0 0 20px rgba(0,229,255,.30)}
+.kartu .layar{height:58px;position:relative;background:radial-gradient(180px 90px at 30% 0%,rgba(0,229,255,.55),transparent 70%),linear-gradient(120deg,#10164a,#070722)}
+.kartu .layar::after{content:"✦";position:absolute;right:14px;top:10px;color:var(--cyan-lembut);text-shadow:0 0 12px var(--cyan)}
 .layar .bulat{
   position:absolute;left:14px;bottom:12px;width:28px;height:28px;border-radius:50%;
-  background:rgba(255,255,255,.92);
+  background:radial-gradient(circle at 35% 35%,#fff,var(--cyan) 75%);
+  box-shadow:0 0 16px rgba(0,229,255,.8);
 }
-.layar.ocid .bulat{box-shadow:-3px 3px 0 var(--tt-cyan),3px -3px 0 var(--tt-pink)}
 .kartu .isi{padding:12px 14px 14px}
-.kartu h3{font-size:15.5px;font-weight:900;line-height:1.25}
+.kartu h3{font-size:15.5px;font-weight:900;line-height:1.25;color:var(--putih)}
 .kartu p{font-size:13.5px;line-height:1.45;font-weight:600;color:var(--muted);margin-top:5px}
 
 /* --- ajakan komentar --- */
 .ajakan{
-  margin-top:30px;border-radius:24px;padding:24px 20px;text-align:center;color:#fff;
-  background:linear-gradient(120deg,var(--ig-1),var(--tt-pink) 55%,var(--ig-3));
-  box-shadow:0 16px 34px rgba(254,44,85,.30);
+  margin-top:30px;border-radius:24px;padding:24px 20px;text-align:center;color:var(--navy);
+  background:linear-gradient(120deg,var(--cyan-lembut),var(--cyan) 52%,var(--cyan2));
+  box-shadow:0 0 34px rgba(0,229,255,.45),0 18px 36px rgba(0,0,0,.45);
 }
 .ajakan .besar{font-size:21px;font-weight:900;line-height:1.35}
-.ajakan p{margin-top:8px;font-size:15px;line-height:1.55;font-weight:600;color:#fff}
+.ajakan p{margin-top:8px;font-size:15px;line-height:1.55;font-weight:700}
 
 footer{margin-top:28px;text-align:center;color:var(--muted);font-size:13.5px;font-weight:600;line-height:1.6}
 
 @media (prefers-reduced-motion:reduce){
-  .logo{animation:none}
+  .logo,.bintang{animation:none}
   a.tombol,.kartu{transition:none}
 }
 </style>
 </head>
 <body>
 <main>
+  <span class="bintang b1" aria-hidden="true">✦</span>
+  <span class="bintang b2" aria-hidden="true">✦</span>
+  <span class="bintang b3" aria-hidden="true">✦</span>
   <header class="kepala">
-    <div class="logo" aria-hidden="true"><span>X</span></div>
+    <img class="logo" src="logo.png" alt="Logo XS XSHINEE" width="128" height="128">
     <span class="stiker">Bayangin kalau…</span>
     <h1>XSHINEE</h1>
     <p class="tagline">Animasi cerita pendek <strong>tiap hari</strong>, yang bikin mikir. Ide komentarmu bisa jadi animasi berikutnya.</p>
@@ -169,23 +163,23 @@ footer{margin-top:28px;text-align:center;color:var(--muted);font-size:13.5px;fon
     </a>
   </nav>
 
-  <h2>Episode unggulan</h2>
+  <h2>Episode <span class="aksen">unggulan</span></h2>
   <p class="sub">Seri “Bayangin Kalau”, tokohnya ganti terus, gayanya tetap.</p>
   <section class="episode" aria-label="Episode unggulan">
     <article class="kartu">
-      <div class="layar raja" aria-hidden="true"><span class="bulat"></span></div>
+      <div class="layar" aria-hidden="true"><span class="bulat"></span></div>
       <div class="isi"><h3>Raja Bimantara</h3><p>Raja yang belajar, takhta bukan segalanya.</p></div>
     </article>
     <article class="kartu">
-      <div class="layar angkringan" aria-hidden="true"><span class="bulat"></span></div>
+      <div class="layar" aria-hidden="true"><span class="bulat"></span></div>
       <div class="isi"><h3>Angkringan Mbak Sari</h3><p>Termos kecil yang bikin angkringannya selalu penuh duluan.</p></div>
     </article>
     <article class="kartu">
-      <div class="layar ocid" aria-hidden="true"><span class="bulat"></span></div>
+      <div class="layar" aria-hidden="true"><span class="bulat"></span></div>
       <div class="isi"><h3>Ocid, Perang 72 Jam</h3><p>Tabungan jutaan mendadak nggak laku buat sebungkus mi.</p></div>
     </article>
     <article class="kartu">
-      <div class="layar bobob" aria-hidden="true"><span class="bulat"></span></div>
+      <div class="layar" aria-hidden="true"><span class="bulat"></span></div>
       <div class="isi"><h3>Bobob, Harga Sebuah Nyawa</h3><p>Stiker nyawa kebal, bayarnya 25 tahun masa muda.</p></div>
     </article>
   </section>
